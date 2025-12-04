@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Kumar - Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Rahul Kumar - Full Stack Web Developer | Future Interns Intern">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; padding: 3rem 1rem; }
+        nav { background: #f8f9fa; padding: 1rem; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a { margin: 0 1.5rem; color: #667eea; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: #764ba2; }
+        section { padding: 3rem 1rem; max-width: 1200px; margin: auto; }
+        .hero { text-align: center; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); padding: 4rem 1rem; border-radius: 20px; margin: 2rem 1rem; }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; color: #333; }
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+        .project-card { border: 1px solid #e0e0e0; padding: 2rem; border-radius: 15px; background: white; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: transform 0.3s; }
+        .project-card:hover { transform: translateY(-5px); }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+        .skill-item { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 2rem; }
+        form { max-width: 600px; margin: auto; }
+        input, textarea { width: 100%; padding: 1rem; margin: 0.75rem 0; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 1rem; transition: border 0.3s; }
+        input:focus, textarea:focus { outline: none; border-color: #667eea; }
+        button { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 2rem; border: none; border-radius: 10px; cursor: pointer; font-size: 1.1rem; transition: transform 0.3s; }
+        button:hover { transform: scale(1.05); }
+        @media (max-width: 768px) { .hero h2 { font-size: 2rem; } nav a { margin: 0 0.5rem; font-size: 0.9rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rahul Kumar</h1>
+        <p>Full Stack Web Development Intern @ Future Interns</p>
+    </header>
+    
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <section id="hero" class="hero">
+        <h2>Hi, I'm Rahul 👋</h2>
+        <p>Passionate learner from India building web applications. Currently completing Full Stack internship at Future Interns. Love coding, competitive programming & data science!</p>
+        <br>
+        <button onclick="scrollTo('contact')">Get In Touch</button>
+    </section>
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Tech enthusiast learning Full Stack Development through Future Interns. Comfortable with programming basics and now focusing on web technologies.</p>
+        <p>Interested in competitive programming, machine learning, and real-world web projects.</p>
+    </section>
+    
+    <section id="projects">
+        <h2
